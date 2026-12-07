@@ -135,6 +135,31 @@
     <string name="did_you_know">✦ Did You Know?</string>
     <string name="planet_3d_hint">Drag planet to rotate the light</string>
 
+    <!-- Planet detail tabs -->
+    <string name="planet_tab_discover">Discover</string>
+    <string name="planet_tab_orbit">Orbit</string>
+    <string name="planet_tab_science">Science</string>
+
+    <!-- Orbit tab labels -->
+    <string name="orbit_semi_major">Semi-Major Axis</string>
+    <string name="orbit_period">Orbital Period</string>
+    <string name="orbit_eccentricity">Eccentricity</string>
+    <string name="orbit_inclination">Inclination</string>
+    <string name="orbit_perihelion">Perihelion</string>
+    <string name="orbit_aphelion">Aphelion</string>
+
+    <!-- Science tab labels -->
+    <string name="science_gravity">Surface Gravity</string>
+    <string name="science_escape_velocity">Escape Velocity</string>
+    <string name="science_density">Density</string>
+    <string name="science_mass">Mass</string>
+    <string name="science_mean_radius">Mean Radius</string>
+    <string name="science_axial_tilt">Axial Tilt</string>
+    <string name="science_avg_temp">Average Temperature</string>
+    <string name="science_discovered_by">Discovered By</string>
+    <string name="science_discovery_date">Discovery Date</string>
+    <string name="science_data_unavailable">Science data not available for this planet.</string>
+
     <!-- Legacy planet names -->
     <string name="mercury_name">Mercury</string>
     <string name="venus_name">Venus</string>

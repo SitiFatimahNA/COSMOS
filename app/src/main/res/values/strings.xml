@@ -135,6 +135,31 @@
     <string name="revolution">Revolusi</string>
     <string name="did_you_know">✦ Tahukah Kamu?</string>
     <string name="planet_3d_hint">Seret planet untuk memutar cahaya</string>
+
+    <!-- Planet detail tabs (Orrery-style) -->
+    <string name="planet_tab_discover">Temukan</string>
+    <string name="planet_tab_orbit">Orbit</string>
+    <string name="planet_tab_science">Sains</string>
+
+    <!-- Orbit tab labels -->
+    <string name="orbit_semi_major">Sumbu Semi-mayor</string>
+    <string name="orbit_period">Periode Orbit</string>
+    <string name="orbit_eccentricity">Eksentrisitas</string>
+    <string name="orbit_inclination">Inklinasi</string>
+    <string name="orbit_perihelion">Perihelion</string>
+    <string name="orbit_aphelion">Aphelion</string>
+
+    <!-- Science tab labels -->
+    <string name="science_gravity">Gravitasi Permukaan</string>
+    <string name="science_escape_velocity">Kecepatan Lepas</string>
+    <string name="science_density">Kepadatan</string>
+    <string name="science_mass">Massa</string>
+    <string name="science_mean_radius">Radius Rata-rata</string>
+    <string name="science_axial_tilt">Kemiringan Sumbu</string>
+    <string name="science_avg_temp">Suhu Rata-rata</string>
+    <string name="science_discovered_by">Ditemukan Oleh</string>
+    <string name="science_discovery_date">Tanggal Penemuan</string>
+    <string name="science_data_unavailable">Data sains tidak tersedia untuk planet ini.</string>
     <string name="mercury_name">Merkurius</string>
     <string name="venus_name">Venus</string>
     <string name="earth_name">Bumi</string>

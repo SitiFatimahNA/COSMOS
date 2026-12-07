@@ -37,6 +37,15 @@ object RetrofitClient {
             .create(NasaImagesApiService::class.java)
     }
 
+    val solarApi: SolarSystemApiService by lazy {
+        Retrofit.Builder()
+            .baseUrl("https://api.le-systeme-solaire.net/")
+            .client(okHttpClient)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+            .create(SolarSystemApiService::class.java)
+    }
+
     // Keep old `api` reference for backward compatibility with NasaGallery
     val api: NasaApi by lazy {
         Retrofit.Builder()
