@@ -7,13 +7,14 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
-// Read NASA_API_KEY from local.properties
+// Read NASA_API_KEY from local.properties — no DEMO_KEY fallback
 val localProperties = Properties()
 val localPropertiesFile = rootProject.file("local.properties")
 if (localPropertiesFile.exists()) {
     localProperties.load(localPropertiesFile.inputStream())
 }
-val nasaApiKey: String = localProperties.getProperty("NASA_API_KEY", "DEMO_KEY")
+val nasaApiKey: String = localProperties.getProperty("NASA_API_KEY")
+    ?: error("NASA_API_KEY not found in local.properties. Add: NASA_API_KEY=your_key_here")
 
 android {
     namespace = "com.siti.cosmos"
